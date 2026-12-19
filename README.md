@@ -1,5 +1,7 @@
 # Sitesy Website Intelligence for MCP
 
+[![Tested with x402-conformance · Optitransfer](https://atsp-protocol.github.io/x402-conformance/badge/sitesy.svg)](https://atsp-protocol.github.io/x402-conformance/matrix/#sitesy) Conformance tested by [Optitransfer/x402-conformance](https://atsp-protocol.github.io/x402-conformance/matrix/#sitesy)
+
 Ten website and domain tools for AI agents, served by the Sitesy API at api.sitesy.ca and paid per call in USDC on Base through the x402 protocol. There is no account, no API key, and no subscription. Whoever runs this server pays for each call from their own wallet, which the server reads from an environment variable and never stores anywhere else.
 
 ## The tools
